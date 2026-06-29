@@ -1,0 +1,39 @@
+<html>
+    <head>
+        
+    </head>
+    <body>
+        <h1>ทดลองเขียน JavaScript</h1>
+        <script src="Bright.js"></script>
+        <script>
+            let student = "สิรศิลป์ ทิมน้อย"
+            let midterm = 30;
+            let final = 60;
+            let totle = midterm+final;
+            document.write("<h3>","คะเเนนกลางภาคได้คะเเนน ",midterm, " คะเเนน","</h3>");
+            document.write("<h3>","คะเเนนปลายภาคได้คะเเนน ",final," คะเเนน","</h3>");
+            document.write("<h3>",student,"ได้คะเเนนรวม ",totle," คะเเนน","</h3>");
+
+            let grade = null;
+            if(totle >= 80){
+                grade="A"
+            }else if(totle >= 75){
+                grade="B+"
+            }else if(totle >= 70){
+                grade="B"
+            }else if(totle >= 65){
+                grade="C+"
+            }else if(totle >= 60){
+                grade="C"
+            }else if(totle >= 55){
+                grade="B+"
+            }else if(totle >= 50){
+                grade="B"
+            }
+            else{
+                grade="F"
+            }
+            document.write("<h2>","เกรด ",grade,"<h2>");
+        </script>
+    </body>
+</html>
